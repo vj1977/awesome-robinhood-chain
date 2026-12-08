@@ -53,6 +53,7 @@ Robinhood Chain launched its public mainnet on **July 1, 2026**. It is a permiss
 ## Monitoring & Verification
 
 - [CHAIN4663 RWA WATCH](https://chain4663.com) - Independent, deterministic monitor for canonical stock tokens: corporate actions and multipliers, oracle health, contract verification, live status, and alerts. Not affiliated with Robinhood.
+- [Robinhood Chain Builder](https://scan.369aether.net/) - Independent, read-only evidence-based Contract Launch Gate beta: block-pinned runtime bytecode and selected EIP-1967 proxy observations for public EVM contracts. Not an audit or safety guarantee; not affiliated with Robinhood.
 - [Contract verifier](https://chain4663.com/verify) - Check whether an address is in the currently accepted canonical registry (anti-impersonation).
 - [Chain status center](https://chain4663.com/service) - Independent availability and component-health tracking with incident history.
 - [Corporate-actions calendar](https://chain4663.com/calendar) - Scheduled and applied multiplier events, with iCal subscription.
