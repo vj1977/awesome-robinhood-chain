@@ -82,6 +82,7 @@ Robinhood Chain launched its public mainnet on **July 1, 2026**. It is a permiss
 - [TRM Labs](https://www.trmlabs.com/) - Compliance and risk analytics.
 - [Zerion](https://zerion.io/) - Wallet data API.
 - [Allium](https://www.allium.so/) - Onchain data indexing.
+- [Holosol](https://holosol.xyz/) - Pay-per-call Robinhood Chain JSON-RPC (`https://holosol.xyz/evm/robinhood`, chainId 4663) over x402 v2 with no API keys.
 
 ## Developer Guides
 
