@@ -56,6 +56,7 @@ Robinhood Chain launched its public mainnet on **July 1, 2026**. It is a permiss
 - [Contract verifier](https://chain4663.com/verify) - Check whether an address is in the currently accepted canonical registry (anti-impersonation).
 - [Chain status center](https://chain4663.com/service) - Independent availability and component-health tracking with incident history.
 - [Corporate-actions calendar](https://chain4663.com/calendar) - Scheduled and applied multiplier events, with iCal subscription.
+- [x402 Warehouse](https://x402warehouse.com) - Verified x402 and MCP catalog with a pre-payment trust check that compares a payment quote (network, asset, recipient, amount) and returns a signed verdict; supports Robinhood Chain USDG.
 
 ## Stock Tokens
 
