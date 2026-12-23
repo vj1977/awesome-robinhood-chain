@@ -49,6 +49,7 @@ Robinhood Chain launched its public mainnet on **July 1, 2026**. It is a permiss
 - [growthepie](https://www.growthepie.com/chains/robinhood) - Transactions, active addresses, and chain fundamentals.
 - [RWA.xyz](https://app.rwa.xyz/stocks) - Tokenized-stock asset class tracking across chains.
 - [Dune](https://dune.com/blockchains/robinhood) - Official Dune integration; community dashboards for chain activity.
+- [ETFi](https://etfi.xyz/issuers/robinhood_chain) - Tokenized stocks and RWA market intelligence terminal with Robinhood Chain issuer coverage, live pricing, spreads, and catalysts.
 
 ## Monitoring & Verification
 
